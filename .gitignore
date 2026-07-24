@@ -1,0 +1,21 @@
+# ===== .NET / Backend =====
+Backend/**/bin/
+Backend/**/obj/
+**/.vs/
+*.user
+*.suo
+
+# ===== React / Frontend =====
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.vite/
+
+# ===== Secrets - never commit these =====
+**/appsettings.Development.json
+**/appsettings.Production.json
+.env
+.env.local
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db
