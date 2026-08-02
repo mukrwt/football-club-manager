@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+**/.vs/
+
+# .NET generated files
+bin/
+obj/
+**/bin/
+**/obj/
+
+# React / Node generated dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
