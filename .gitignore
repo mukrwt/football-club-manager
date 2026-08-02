@@ -2,15 +2,19 @@
 .vs/
 **/.vs/
 
-# .NET build output
+# .NET generated files
 bin/
 obj/
 **/bin/
 **/obj/
 
-# React / Node
+# React / Node generated dependencies
 node_modules/
 **/node_modules/
+
+# Build output
+dist/
+build/
 
 # Environment files
 .env
